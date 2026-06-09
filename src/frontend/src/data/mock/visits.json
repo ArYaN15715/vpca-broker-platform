@@ -1,0 +1,58 @@
+[
+  {
+    "id": "visit-001",
+    "clientId": "client-001",
+    "clientName": "Aryan Kapoor",
+    "clientPhone": "9898989898",
+    "propertyId": "prop-001",
+    "propertyName": "Luxury 3BHK Apartment in Alkapuri",
+    "propertyAddress": "803, Sunrise Heights, Alkapuri, Vadodara - 390007",
+    "scheduledAt": "2026-06-10T11:00:00Z",
+    "status": "Scheduled",
+    "notes": "Client wants to check sun direction and floor plan details.",
+    "assignedBroker": "broker-001",
+    "createdAt": "2026-06-08T10:00:00Z"
+  },
+  {
+    "id": "visit-002",
+    "clientId": "client-002",
+    "clientName": "Meenakshi Iyer",
+    "clientPhone": "9777666555",
+    "propertyId": "prop-003",
+    "propertyName": "Premium Office Space in Vadodara Central",
+    "propertyAddress": "4th Floor, Ganga Arcade, Race Course, Vadodara - 390007",
+    "scheduledAt": "2026-06-09T15:00:00Z",
+    "status": "Confirmed",
+    "notes": "Bring updated floor plans. Show server room and parking allocation.",
+    "assignedBroker": "broker-002",
+    "createdAt": "2026-06-07T14:00:00Z"
+  },
+  {
+    "id": "visit-003",
+    "clientId": "client-003",
+    "clientName": "Dinesh Panchal",
+    "clientPhone": "9666555444",
+    "propertyId": "prop-004",
+    "propertyName": "Commercial Shop in Manjalpur Market",
+    "propertyAddress": "Shop No. 12, Manjalpur Commerce Hub, Vadodara - 390011",
+    "scheduledAt": "2026-05-28T10:00:00Z",
+    "status": "Completed",
+    "notes": "Client was satisfied. Proceeded to negotiation.",
+    "assignedBroker": "broker-003",
+    "createdAt": "2026-05-25T09:00:00Z"
+  },
+  {
+    "id": "visit-004",
+    "clientId": "client-004",
+    "clientName": "Kavitha Reddy",
+    "clientPhone": "9555444333",
+    "propertyId": "prop-001",
+    "propertyName": "Luxury 3BHK Apartment in Alkapuri",
+    "propertyAddress": "803, Sunrise Heights, Alkapuri, Vadodara - 390007",
+    "scheduledAt": "2026-06-03T10:00:00Z",
+    "status": "Cancelled",
+    "notes": "Client rescheduled. Personal emergency.",
+    "assignedBroker": "broker-001",
+    "createdAt": "2026-06-01T12:00:00Z"
+  }
+]

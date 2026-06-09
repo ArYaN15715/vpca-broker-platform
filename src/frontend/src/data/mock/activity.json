@@ -1,0 +1,82 @@
+[
+  {
+    "id": "act-001",
+    "type": "inquiry",
+    "title": "New Inquiry Received",
+    "description": "Rajesh Patel submitted an inquiry for Luxury 3BHK Apartment in Alkapuri.",
+    "entityId": "prop-001",
+    "entityName": "3BHK Alkapuri Apartment",
+    "actorName": "Rajesh Kumar Patel",
+    "timestamp": "2026-06-09T09:30:00Z"
+  },
+  {
+    "id": "act-002",
+    "type": "visit_scheduled",
+    "title": "Site Visit Scheduled",
+    "description": "Site visit for Aryan Kapoor confirmed at Alkapuri apartment on June 10 at 11 AM.",
+    "entityId": "visit-001",
+    "entityName": "Alkapuri Apartment Visit",
+    "actorName": "You",
+    "timestamp": "2026-06-08T10:00:00Z"
+  },
+  {
+    "id": "act-003",
+    "type": "deal_updated",
+    "title": "Deal Stage Updated",
+    "description": "Aryan Kapoor — Alkapuri deal moved to Negotiation stage.",
+    "entityId": "deal-001",
+    "entityName": "Alkapuri Deal",
+    "actorName": "You",
+    "timestamp": "2026-06-06T12:00:00Z"
+  },
+  {
+    "id": "act-004",
+    "type": "property_approved",
+    "title": "Property Listing Approved",
+    "description": "Your listing 'Premium Office Space in Vadodara Central' has been approved and is now live.",
+    "entityId": "prop-003",
+    "entityName": "Race Course Office",
+    "actorName": "Admin",
+    "timestamp": "2026-06-05T10:00:00Z"
+  },
+  {
+    "id": "act-005",
+    "type": "requirement_posted",
+    "title": "Buyer Requirement Posted",
+    "description": "Priya Mehta posted a requirement for 4BHK Villa in Gotri area, budget up to ₹3Cr.",
+    "entityId": "req-002",
+    "entityName": "4BHK Villa Requirement",
+    "actorName": "Priya Mehta",
+    "timestamp": "2026-06-05T11:00:00Z"
+  },
+  {
+    "id": "act-006",
+    "type": "lead_added",
+    "title": "New Lead Added",
+    "description": "Hot lead Rajesh Kumar Patel (9876****10) added via website inquiry.",
+    "entityId": "lead-001",
+    "entityName": "Rajesh Kumar Patel",
+    "actorName": "System",
+    "timestamp": "2026-06-07T10:00:00Z"
+  },
+  {
+    "id": "act-007",
+    "type": "message_received",
+    "title": "New Message",
+    "description": "Meenakshi Iyer sent you a message about office parking.",
+    "entityId": "conv-002",
+    "entityName": "Meenakshi Iyer",
+    "actorName": "Meenakshi Iyer",
+    "timestamp": "2026-06-09T10:30:00Z"
+  },
+  {
+    "id": "act-008",
+    "type": "deal_updated",
+    "title": "Token Paid — Deal Closing",
+    "description": "Meenakshi Iyer has paid token amount for Race Course Office Space. Deal closing soon!",
+    "entityId": "deal-006",
+    "entityName": "Race Course Office Deal",
+    "actorName": "You",
+    "timestamp": "2026-06-08T15:00:00Z"
+  }
+]

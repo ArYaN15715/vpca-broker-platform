@@ -1,0 +1,80 @@
+[
+  {
+    "id": "conv-001",
+    "participantId": "client-001",
+    "participantName": "Aryan Kapoor",
+    "lastMessage": "Thanks for the property details. I'll check with the bank and revert by tomorrow.",
+    "lastMessageTime": "2026-06-09T09:00:00Z",
+    "unreadCount": 2,
+    "messages": [
+      {
+        "id": "msg-001",
+        "senderId": "broker-001",
+        "senderName": "You",
+        "content": "Hi Aryan, I've shared the detailed brochure for the Alkapuri apartment. Let me know if you'd like to schedule a revisit.",
+        "timestamp": "2026-06-08T16:00:00Z",
+        "isOwn": true
+      },
+      {
+        "id": "msg-002",
+        "senderId": "client-001",
+        "senderName": "Aryan Kapoor",
+        "content": "Thanks for the property details. I'll check with the bank and revert by tomorrow.",
+        "timestamp": "2026-06-09T09:00:00Z",
+        "isOwn": false
+      }
+    ]
+  },
+  {
+    "id": "conv-002",
+    "participantId": "client-002",
+    "participantName": "Meenakshi Iyer",
+    "lastMessage": "Can you confirm the parking slots for tomorrow's visit?",
+    "lastMessageTime": "2026-06-09T10:30:00Z",
+    "unreadCount": 1,
+    "messages": [
+      {
+        "id": "msg-003",
+        "senderId": "client-002",
+        "senderName": "Meenakshi Iyer",
+        "content": "Looking forward to the office tour tomorrow. What time works best?",
+        "timestamp": "2026-06-09T08:00:00Z",
+        "isOwn": false
+      },
+      {
+        "id": "msg-004",
+        "senderId": "broker-002",
+        "senderName": "You",
+        "content": "3 PM is confirmed. I'll meet you in the lobby.",
+        "timestamp": "2026-06-09T09:00:00Z",
+        "isOwn": true
+      },
+      {
+        "id": "msg-005",
+        "senderId": "client-002",
+        "senderName": "Meenakshi Iyer",
+        "content": "Can you confirm the parking slots for tomorrow's visit?",
+        "timestamp": "2026-06-09T10:30:00Z",
+        "isOwn": false
+      }
+    ]
+  },
+  {
+    "id": "conv-003",
+    "participantId": "lead-001",
+    "participantName": "Rajesh Kumar Patel",
+    "lastMessage": "I'm very interested. What's the lowest the owner will go?",
+    "lastMessageTime": "2026-06-08T18:00:00Z",
+    "unreadCount": 0,
+    "messages": [
+      {
+        "id": "msg-006",
+        "senderId": "lead-001",
+        "senderName": "Rajesh Kumar Patel",
+        "content": "I'm very interested. What's the lowest the owner will go?",
+        "timestamp": "2026-06-08T18:00:00Z",
+        "isOwn": false
+      }
+    ]
+  }
+]

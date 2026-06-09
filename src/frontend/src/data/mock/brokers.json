@@ -1,0 +1,62 @@
+[
+  {
+    "id": "broker-001",
+    "name": "Deepak Sharma",
+    "email": "deepak.sharma@vpcabrokers.in",
+    "phone": "9824400001",
+    "status": "Active",
+    "memberSince": "2015-04-10T00:00:00Z",
+    "listingsCount": 23,
+    "dealsCount": 87,
+    "specializations": ["Residential", "Commercial"],
+    "location": "Alkapuri, Vadodara"
+  },
+  {
+    "id": "broker-002",
+    "name": "Anita Menon",
+    "email": "anita.menon@gmail.com",
+    "phone": "9824400002",
+    "status": "Active",
+    "memberSince": "2018-08-01T00:00:00Z",
+    "listingsCount": 15,
+    "dealsCount": 42,
+    "specializations": ["Luxury Residential", "NRI"],
+    "location": "Gotri, Vadodara"
+  },
+  {
+    "id": "broker-003",
+    "name": "Manish Trivedi",
+    "email": "manish.trivedi@gmail.com",
+    "phone": "9824400003",
+    "status": "Suspended",
+    "memberSince": "2020-02-15T00:00:00Z",
+    "listingsCount": 8,
+    "dealsCount": 19,
+    "specializations": ["Commercial", "Shops"],
+    "location": "Manjalpur, Vadodara"
+  },
+  {
+    "id": "broker-004",
+    "name": "Rekha Gupta",
+    "email": "rekha.gupta@gmail.com",
+    "phone": "9824400004",
+    "status": "Pending",
+    "memberSince": "2026-05-20T00:00:00Z",
+    "listingsCount": 2,
+    "dealsCount": 3,
+    "specializations": ["Residential"],
+    "location": "Vasna, Vadodara"
+  },
+  {
+    "id": "broker-005",
+    "name": "Sanjay Joshi",
+    "email": "sanjay.joshi@gmail.com",
+    "phone": "9824400005",
+    "status": "Active",
+    "memberSince": "2016-11-12T00:00:00Z",
+    "listingsCount": 31,
+    "dealsCount": 115,
+    "specializations": ["Residential", "Plots", "Agricultural"],
+    "location": "Waghodia Road, Vadodara"
+  }
+]

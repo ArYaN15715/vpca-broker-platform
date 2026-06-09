@@ -1,0 +1,120 @@
+[
+  {
+    "id": "member-001",
+    "name": "Kantibhai Patel",
+    "designation": "President",
+    "company": "Patel Properties Pvt Ltd",
+    "phone": "9824411111",
+    "email": "kantibhai@vpcabrokers.in",
+    "memberType": "Founding",
+    "specializations": ["Residential", "Commercial", "Land Acquisition"],
+    "yearsExperience": 28,
+    "location": "Alkapuri, Vadodara",
+    "joinedAt": "2009-06-01T00:00:00Z",
+    "socialLinks": { "linkedin": "https://linkedin.com" }
+  },
+  {
+    "id": "member-002",
+    "name": "Varsha Desai",
+    "designation": "Vice President",
+    "company": "Desai Realty Associates",
+    "phone": "9824422222",
+    "email": "varsha.desai@vpcabrokers.in",
+    "memberType": "Founding",
+    "specializations": ["Luxury Residential", "NRI Investments"],
+    "yearsExperience": 22,
+    "location": "Gotri, Vadodara",
+    "joinedAt": "2009-06-01T00:00:00Z",
+    "socialLinks": {
+      "instagram": "https://instagram.com",
+      "linkedin": "https://linkedin.com"
+    }
+  },
+  {
+    "id": "member-003",
+    "name": "Suresh Mehta",
+    "designation": "Secretary",
+    "company": "Mehta Property Consultants",
+    "phone": "9824433333",
+    "email": "suresh.mehta@gmail.com",
+    "memberType": "Executive Committee",
+    "specializations": ["Commercial", "Industrial"],
+    "yearsExperience": 18,
+    "location": "Race Course, Vadodara",
+    "joinedAt": "2011-03-15T00:00:00Z",
+    "socialLinks": {}
+  },
+  {
+    "id": "member-004",
+    "name": "Bharati Shah",
+    "designation": "Treasurer",
+    "company": "Shah Builders & Brokers",
+    "phone": "9824444444",
+    "email": "bharati.shah@gmail.com",
+    "memberType": "Executive Committee",
+    "specializations": ["Residential", "Affordable Housing"],
+    "yearsExperience": 15,
+    "location": "Manjalpur, Vadodara",
+    "joinedAt": "2012-07-20T00:00:00Z",
+    "socialLinks": {}
+  },
+  {
+    "id": "member-005",
+    "name": "Rajendra Bhatt",
+    "designation": "Joint Secretary",
+    "company": "Bhatt Estate Agency",
+    "phone": "9824455555",
+    "email": "rajendra.bhatt@gmail.com",
+    "memberType": "Executive Committee",
+    "specializations": ["Residential", "Plots"],
+    "yearsExperience": 14,
+    "location": "Waghodia Road, Vadodara",
+    "joinedAt": "2013-01-10T00:00:00Z",
+    "socialLinks": {}
+  },
+  {
+    "id": "member-006",
+    "name": "Neha Trivedi",
+    "designation": "Senior Broker",
+    "company": "Trivedi Property Hub",
+    "phone": "9824466666",
+    "email": "neha.trivedi@gmail.com",
+    "memberType": "General",
+    "specializations": ["Residential", "Rental"],
+    "yearsExperience": 8,
+    "location": "Sayajigunj, Vadodara",
+    "joinedAt": "2018-04-05T00:00:00Z",
+    "socialLinks": { "instagram": "https://instagram.com" }
+  },
+  {
+    "id": "member-007",
+    "name": "Harshad Jain",
+    "designation": "Property Consultant",
+    "company": "Jain Realtors",
+    "phone": "9824477777",
+    "email": "harshad.jain@gmail.com",
+    "memberType": "General",
+    "specializations": ["Commercial", "Shops", "Offices"],
+    "yearsExperience": 6,
+    "location": "Manjalpur, Vadodara",
+    "joinedAt": "2020-09-12T00:00:00Z",
+    "socialLinks": {}
+  },
+  {
+    "id": "member-008",
+    "name": "Pooja Agrawal",
+    "designation": "Broker",
+    "company": "Agrawal Real Estate",
+    "phone": "9824488888",
+    "email": "pooja.agrawal@gmail.com",
+    "memberType": "General",
+    "specializations": ["Residential", "New Projects"],
+    "yearsExperience": 4,
+    "location": "Vasna, Vadodara",
+    "joinedAt": "2022-02-01T00:00:00Z",
+    "socialLinks": {
+      "instagram": "https://instagram.com",
+      "linkedin": "https://linkedin.com"
+    }
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "doc-001",
+    "name": "Sale Agreement - Alkapuri Apartment.pdf",
+    "type": "PDF",
+    "folder": "Agreements",
+    "size": 245678,
+    "url": "/documents/sale-agreement-alkapuri.pdf",
+    "uploadedBy": "broker-001",
+    "relatedProperty": "prop-001",
+    "createdAt": "2026-06-06T11:00:00Z"
+  },
+  {
+    "id": "doc-002",
+    "name": "Alkapuri Apartment Brochure.pdf",
+    "type": "PDF",
+    "folder": "Brochures",
+    "size": 3456789,
+    "url": "/documents/alkapuri-brochure.pdf",
+    "uploadedBy": "broker-001",
+    "relatedProperty": "prop-001",
+    "createdAt": "2026-05-12T09:00:00Z"
+  },
+  {
+    "id": "doc-003",
+    "name": "Gotri Villa - Master Bedroom.jpg",
+    "type": "JPG",
+    "folder": "Property Images",
+    "size": 1234567,
+    "url": "/assets/images/placeholder.svg",
+    "uploadedBy": "broker-002",
+    "relatedProperty": "prop-002",
+    "createdAt": "2026-04-22T14:00:00Z"
+  },
+  {
+    "id": "doc-004",
+    "name": "Manjalpur Shop - Title Deed.pdf",
+    "type": "PDF",
+    "folder": "Ownership Docs",
+    "size": 567890,
+    "url": "/documents/manjalpur-title-deed.pdf",
+    "uploadedBy": "broker-003",
+    "relatedProperty": "prop-004",
+    "createdAt": "2026-05-28T10:00:00Z"
+  },
+  {
+    "id": "doc-005",
+    "name": "Race Course Office - Floor Plan.docx",
+    "type": "DOCX",
+    "folder": "Brochures",
+    "size": 789012,
+    "url": "/documents/race-course-floor-plan.docx",
+    "uploadedBy": "broker-002",
+    "relatedProperty": "prop-003",
+    "createdAt": "2026-05-26T13:00:00Z"
+  }
+]

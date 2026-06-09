@@ -1,0 +1,58 @@
+[
+  {
+    "id": "req-001",
+    "buyerInitials": "AK",
+    "budget": { "min": 7000000, "max": 10000000 },
+    "location": ["Alkapuri", "Gotri", "Vasna"],
+    "propertyType": "Apartment",
+    "bhk": "3BHK",
+    "transaction": "Buy",
+    "notes": "Looking for east-facing apartment with parking. Gated community preferred. Ready to move.",
+    "postedBy": "Deepak Sharma",
+    "postedById": "broker-001",
+    "isVerified": true,
+    "createdAt": "2026-06-07T10:00:00Z"
+  },
+  {
+    "id": "req-002",
+    "buyerInitials": "PM",
+    "budget": { "min": 20000000, "max": 30000000 },
+    "location": ["Gotri", "Sama", "Waghodia Road"],
+    "propertyType": "Villa",
+    "bhk": "4BHK+",
+    "transaction": "Buy",
+    "notes": "HNI buyer. Needs swimming pool, servant quarters, large garden. Cash buyer, quick close.",
+    "postedBy": "Anita Menon",
+    "postedById": "broker-002",
+    "isVerified": true,
+    "createdAt": "2026-06-05T11:00:00Z"
+  },
+  {
+    "id": "req-003",
+    "buyerInitials": "SA",
+    "budget": { "min": 60000, "max": 100000 },
+    "location": ["Race Course", "Sayajigunj", "Alkapuri"],
+    "propertyType": "Office",
+    "bhk": "1000-1500 sqft",
+    "transaction": "Rent",
+    "notes": "CA firm looking for professional space. Ground or 1st floor preferred. Needs parking for 5 cars.",
+    "postedBy": "Manish Trivedi",
+    "postedById": "broker-003",
+    "isVerified": false,
+    "createdAt": "2026-06-04T15:00:00Z"
+  },
+  {
+    "id": "req-004",
+    "buyerInitials": "VP",
+    "budget": { "min": 2500000, "max": 4000000 },
+    "location": ["Manjalpur", "Gorwa", "Karelibaug"],
+    "propertyType": "Apartment",
+    "bhk": "2BHK",
+    "transaction": "Buy",
+    "notes": "First-time homebuyer. Interested in PMAY subsidy eligibility. Needs vastu-compliant unit.",
+    "postedBy": "Sanjay Joshi",
+    "postedById": "broker-005",
+    "isVerified": true,
+    "createdAt": "2026-06-03T09:00:00Z"
+  }
+]

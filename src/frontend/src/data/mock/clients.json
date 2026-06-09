@@ -1,0 +1,76 @@
+[
+  {
+    "id": "client-001",
+    "name": "Aryan Kapoor",
+    "phone": "9898989898",
+    "email": "aryan.kapoor@gmail.com",
+    "status": "Active",
+    "preferences": {
+      "propertyTypes": ["Apartment", "Villa"],
+      "locations": ["Alkapuri", "Gotri", "Vasna"],
+      "budget": { "min": 7000000, "max": 12000000 },
+      "bedrooms": 3,
+      "transaction": "Buy"
+    },
+    "propertiesShown": ["prop-001", "prop-002"],
+    "lastContact": "2026-06-08T10:00:00Z",
+    "notes": "Looking for a premium 3BHK. Has pre-approved home loan of ₹90L. Prefers gated community.",
+    "assignedTo": "broker-001",
+    "createdAt": "2026-05-01T09:00:00Z"
+  },
+  {
+    "id": "client-002",
+    "name": "Meenakshi Iyer",
+    "phone": "9777666555",
+    "email": "meenakshi.iyer@gmail.com",
+    "status": "Active",
+    "preferences": {
+      "propertyTypes": ["Office"],
+      "locations": ["Race Course", "Sayajigunj"],
+      "budget": { "min": 60000, "max": 120000 },
+      "transaction": "Rent"
+    },
+    "propertiesShown": ["prop-003"],
+    "lastContact": "2026-06-07T14:00:00Z",
+    "notes": "Expanding her design studio. Needs open plan layout with natural light.",
+    "assignedTo": "broker-002",
+    "createdAt": "2026-04-15T11:00:00Z"
+  },
+  {
+    "id": "client-003",
+    "name": "Dinesh Panchal",
+    "phone": "9666555444",
+    "email": "dinesh.panchal@yahoo.com",
+    "status": "Converted",
+    "preferences": {
+      "propertyTypes": ["Shop"],
+      "locations": ["Manjalpur", "Waghodia Road"],
+      "budget": { "min": 3500000, "max": 5000000 },
+      "transaction": "Buy"
+    },
+    "propertiesShown": ["prop-004"],
+    "lastContact": "2026-05-30T16:00:00Z",
+    "notes": "Purchased prop-004. Closed deal. Interested in more commercial properties.",
+    "assignedTo": "broker-003",
+    "createdAt": "2026-03-10T10:00:00Z"
+  },
+  {
+    "id": "client-004",
+    "name": "Kavitha Reddy",
+    "phone": "9555444333",
+    "email": "kavitha.reddy@gmail.com",
+    "status": "Inactive",
+    "preferences": {
+      "propertyTypes": ["Apartment"],
+      "locations": ["Vadsar", "Waghodia"],
+      "budget": { "min": 2500000, "max": 4000000 },
+      "bedrooms": 2,
+      "transaction": "Buy"
+    },
+    "propertiesShown": [],
+    "lastContact": "2026-04-20T09:00:00Z",
+    "notes": "On hold — waiting for property prices to stabilize. Will re-engage in 3 months.",
+    "assignedTo": "broker-001",
+    "createdAt": "2026-02-20T08:00:00Z"
+  }
+]

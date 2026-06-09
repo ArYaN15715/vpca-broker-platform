@@ -1,0 +1,27 @@
+{
+  "overview": "VPCA is a premium dual-purpose platform for the Vadodara Property Brokers Association — featuring a public association website and a private broker CRM dashboard with lead management, property listings, deal pipeline, analytics, and more.",
+  "features": [
+    "Public association website with 7 pages",
+    "Broker CRM dashboard with KPI cards and analytics",
+    "Kanban deal pipeline with drag-and-drop",
+    "Lead management with hot leads tracking",
+    "Property listings with table and grid views",
+    "Client management with two-pane detail view",
+    "WhatsApp-style messaging interface",
+    "Document management with folder structure",
+    "Admin shell for broker management",
+    "Dark mode with localStorage persistence"
+  ],
+  "category": "real-estate-crm",
+  "tags": [
+    "real-estate",
+    "crm",
+    "dashboard",
+    "broker",
+    "india",
+    "property-management",
+    "kanban",
+    "analytics"
+  ],
+  "last_updated": "2026-06-09T06:37:23.368Z"
+}

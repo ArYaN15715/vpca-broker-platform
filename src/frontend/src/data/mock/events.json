@@ -1,0 +1,70 @@
+[
+  {
+    "id": "event-001",
+    "title": "VPCA Annual General Meeting 2026",
+    "description": "Annual general meeting for all VPCA members. Review of 2025 performance, election of new executive committee, and strategic plan for 2026-27.",
+    "category": "Meeting",
+    "status": "Upcoming",
+    "date": "2026-06-28T00:00:00Z",
+    "time": "10:00 AM",
+    "venue": "Hotel Welcomhotel Vadodara, Alkapuri",
+    "image": "/assets/event-1.jpg",
+    "registrations": 87,
+    "maxCapacity": 150,
+    "organizer": "VPCA Secretariat"
+  },
+  {
+    "id": "event-002",
+    "title": "Real Estate Investment Workshop",
+    "description": "A hands-on workshop on identifying high-yield investment properties in Tier-2 cities. Expert speakers from leading developers and finance companies.",
+    "category": "Training",
+    "status": "Upcoming",
+    "date": "2026-07-15T00:00:00Z",
+    "time": "9:00 AM",
+    "venue": "PDPU Knowledge Corridor, Gandhinagar",
+    "image": "/assets/event-2.jpg",
+    "registrations": 45,
+    "maxCapacity": 80,
+    "organizer": "VPCA Education Committee"
+  },
+  {
+    "id": "event-003",
+    "title": "Navratri Celebration & Networking Night",
+    "description": "Annual Navratri celebration for VPCA members, families, and valued clients. A night of dance, music, and meaningful connections.",
+    "category": "Celebration",
+    "status": "Upcoming",
+    "date": "2026-10-02T00:00:00Z",
+    "time": "7:00 PM",
+    "venue": "Vadodara Race Course Ground",
+    "image": "/assets/event-3.jpg",
+    "registrations": 23,
+    "maxCapacity": 500,
+    "organizer": "VPCA Cultural Committee"
+  },
+  {
+    "id": "event-004",
+    "title": "Broker Technology Summit 2025",
+    "description": "Summit focused on digital tools, PropTech adoption, and leveraging AI in real estate brokerage. Covered topics: CRM, digital marketing, virtual tours.",
+    "category": "Business Event",
+    "status": "Past",
+    "date": "2025-11-20T00:00:00Z",
+    "time": "9:30 AM",
+    "venue": "The Fern Residency, Vadodara",
+    "registrations": 112,
+    "maxCapacity": 120,
+    "organizer": "VPCA Tech Committee"
+  },
+  {
+    "id": "event-005",
+    "title": "Blood Donation Drive — Seva 2025",
+    "description": "VPCA's annual blood donation drive in collaboration with SSG Hospital. Brokers and their families participated actively.",
+    "category": "Social Work",
+    "status": "Past",
+    "date": "2025-08-15T00:00:00Z",
+    "time": "8:00 AM",
+    "venue": "SSG Hospital, Vadodara",
+    "registrations": 64,
+    "maxCapacity": 100,
+    "organizer": "VPCA Social Wing"
+  }
+]
